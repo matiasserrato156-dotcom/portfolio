@@ -1,0 +1,520 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080b14">
+    <meta name="description" content="Portafolio personal de Matías Serrato. Developer in Progress. Proyectos, tecnologías, aprendizaje y desarrollo de software.">
+
+    <title>Matías Serrato | Developer in Progress</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Fondo decorativo -->
+    <div class="background-effects" aria-hidden="true">
+        <div class="gradient-orb orb-one"></div>
+        <div class="gradient-orb orb-two"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navegación -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-bracket">&lt;</span>MS<span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Abrir menú"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+                <li><a href="#tecnologias" class="nav-link">Tecnologías</a></li>
+                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li><a href="#objetivos" class="nav-link">Objetivos</a></li>
+                <li><a href="#contacto" class="nav-link nav-contact">Contacto</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Inicio -->
+        <section class="hero section" id="inicio">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <div class="availability">
+                        <span class="status-dot"></span>
+                        En constante aprendizaje y desarrollo
+                    </div>
+
+                    <p class="hero-greeting">HOLA, SOY</p>
+
+                    <h1>
+                        MATÍAS
+                        <span class="gradient-text">SERRATO.</span>
+                    </h1>
+
+                    <h2 class="hero-subtitle">
+                        DEVELOPER <span>IN PROGRESS</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        Construyendo mi camino en el mundo de la tecnología,
+                        desarrollando proyectos, explorando nuevas herramientas
+                        y convirtiendo ideas en soluciones digitales.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#proyectos" class="btn btn-primary">
+                            Explorar proyectos
+                            <span>↗</span>
+                        </a>
+
+                        <a href="#contacto" class="btn btn-secondary">
+                            Contactarme
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/matiasserrato156-dotcom"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+                        <span class="social-divider">/</span>
+                        <span>Colombia</span>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+                    <div class="code-window">
+
+                        <div class="window-header">
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span>developer.js</span>
+                        </div>
+
+                        <div class="code-content">
+                            <p><span class="code-purple">const</span> developer = {</p>
+                            <p class="code-indent">
+                                name: <span class="code-green">'Matías Serrato'</span>,
+                            </p>
+                            <p class="code-indent">
+                                role: <span class="code-green">'Developer in Progress'</span>,
+                            </p>
+                            <p class="code-indent">
+                                location: <span class="code-green">'Colombia'</span>,
+                            </p>
+                            <p class="code-indent">
+                                learning: [
+                            </p>
+                            <p class="code-indent code-indent-two">
+                                <span class="code-green">'Programming'</span>,
+                            </p>
+                            <p class="code-indent code-indent-two">
+                                <span class="code-green">'Databases'</span>,
+                            </p>
+                            <p class="code-indent code-indent-two">
+                                <span class="code-green">'Software Development'</span>
+                            </p>
+                            <p class="code-indent">],</p>
+                            <p class="code-indent">
+                                status: <span class="code-purple">true</span>
+                            </p>
+                            <p>};</p>
+                            <br>
+                            <p>
+                                <span class="code-purple">console</span>.log(
+                            </p>
+                            <p class="code-indent">
+                                <span class="code-green">'Building the future...'</span>
+                            </p>
+                            <p>);</p>
+                            <span class="code-cursor"></span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="#sobre-mi" class="scroll-indicator">
+                <span></span>
+                Desliza para explorar
+            </a>
+        </section>
+
+        <!-- Sobre mí -->
+        <section class="section about-section" id="sobre-mi">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">01 / SOBRE MÍ</span>
+                    <h2>Construyendo mi <span class="gradient-text">camino.</span></h2>
+                    <p>Aprender, experimentar y crear.</p>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-card about-main">
+                        <span class="card-number">01</span>
+
+                        <h3>¿Quién soy?</h3>
+
+                        <p>
+                            Soy una persona interesada en la tecnología,
+                            la programación y el desarrollo de software.
+                            Actualmente estoy construyendo mis conocimientos
+                            y fortaleciendo mis habilidades mediante la
+                            práctica y el desarrollo de proyectos.
+                        </p>
+
+                        <p>
+                            Mi objetivo es crecer profesionalmente,
+                            comprender cómo funcionan las tecnologías
+                            y desarrollar soluciones que aporten valor.
+                        </p>
+                    </div>
+
+                    <div class="about-card about-highlight">
+                        <span class="card-number">02</span>
+
+                        <div class="highlight-icon">⌘</div>
+
+                        <h3>Mentalidad de crecimiento</h3>
+
+                        <p>
+                            Cada proyecto representa una oportunidad
+                            para aprender algo nuevo, mejorar y avanzar.
+                        </p>
+                    </div>
+
+                    <div class="about-card about-highlight">
+                        <span class="card-number">03</span>
+
+                        <div class="highlight-icon">⚡</div>
+
+                        <h3>Aprender haciendo</h3>
+
+                        <p>
+                            Exploro tecnologías y aplico mis conocimientos
+                            en proyectos prácticos.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Tecnologías -->
+        <section class="section technologies-section" id="tecnologias">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">02 / TECNOLOGÍAS</span>
+                    <h2>Herramientas que estoy <span class="gradient-text">explorando.</span></h2>
+                    <p>Conocimientos en desarrollo y aprendizaje continuo.</p>
+                </div>
+
+                <div class="tech-grid">
+
+                    <article class="tech-card">
+                        <div class="tech-icon">HTML</div>
+                        <h3>HTML5</h3>
+                        <p>Estructura web</p>
+                    </article>
+
+                    <article class="tech-card">
+                        <div class="tech-icon">CSS</div>
+                        <h3>CSS3</h3>
+                        <p>Diseño y estilos</p>
+                    </article>
+
+                    <article class="tech-card">
+                        <div class="tech-icon">JS</div>
+                        <h3>JavaScript</h3>
+                        <p>Interactividad web</p>
+                    </article>
+
+                    <article class="tech-card">
+                        <div class="tech-icon">KT</div>
+                        <h3>Kotlin</h3>
+                        <p>Desarrollo de aplicaciones</p>
+                    </article>
+
+                    <article class="tech-card">
+                        <div class="tech-icon">SQL</div>
+                        <h3>SQLite</h3>
+                        <p>Gestión de datos</p>
+                    </article>
+
+                    <article class="tech-card">
+                        <div class="tech-icon">GH</div>
+                        <h3>GitHub</h3>
+                        <p>Control de versiones</p>
+                    </article>
+
+                </div>
+
+                <p class="tech-note">
+                    Estas son tecnologías que estoy aprendiendo y utilizando
+                    en mi proceso de formación.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section class="section projects-section" id="proyectos">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">03 / PROYECTOS</span>
+                    <h2>Ideas convertidas en <span class="gradient-text">proyectos.</span></h2>
+                    <p>Experiencias prácticas que forman parte de mi aprendizaje.</p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-category">PROYECTO 01</span>
+                            <span class="project-symbol">01</span>
+                        </div>
+
+                        <div class="project-visual project-visual-one">
+                            <span>RAÍCES</span>
+                        </div>
+
+                        <div class="project-info">
+                            <h3>RAÍCES</h3>
+
+                            <p>
+                                Proyecto enfocado en desarrollar una solución
+                                digital, aplicando conocimientos de diseño,
+                                organización y desarrollo.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Desarrollo</span>
+                                <span>Diseño</span>
+                                <span>Aprendizaje</span>
+                            </div>
+
+                            <span class="project-status">
+                                Proyecto en desarrollo
+                            </span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-category">PROYECTO 02</span>
+                            <span class="project-symbol">02</span>
+                        </div>
+
+                        <div class="project-visual project-visual-two">
+                            <span>BIBLIOSENA</span>
+                        </div>
+
+                        <div class="project-info">
+                            <h3>BIBLIOSENA</h3>
+
+                            <p>
+                                Proyecto orientado al entorno bibliotecario,
+                                con el propósito de explorar soluciones
+                                tecnológicas para la gestión de información.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Gestión</span>
+                                <span>Software</span>
+                                <span>Organización</span>
+                            </div>
+
+                            <span class="project-status">
+                                Proyecto en desarrollo
+                            </span>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Objetivos -->
+        <section class="section goals-section" id="objetivos">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">04 / OBJETIVOS</span>
+                    <h2>Mirando hacia el <span class="gradient-text">futuro.</span></h2>
+                    <p>Metas que impulsan mi crecimiento tecnológico.</p>
+                </div>
+
+                <div class="goals-container">
+
+                    <article class="goal-item">
+                        <span class="goal-number">01</span>
+                        <div>
+                            <h3>Fortalecer mis conocimientos</h3>
+                            <p>
+                                Profundizar en programación, bases de datos
+                                y desarrollo de software.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="goal-item">
+                        <span class="goal-number">02</span>
+                        <div>
+                            <h3>Desarrollar proyectos completos</h3>
+                            <p>
+                                Transformar ideas en aplicaciones y soluciones
+                                funcionales.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="goal-item">
+                        <span class="goal-number">03</span>
+                        <div>
+                            <h3>Explorar nuevas tecnologías</h3>
+                            <p>
+                                Aprender herramientas que amplíen mis
+                                capacidades de desarrollo.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="goal-item">
+                        <span class="goal-number">04</span>
+                        <div>
+                            <h3>Crecer profesionalmente</h3>
+                            <p>
+                                Construir experiencia y prepararme para
+                                nuevas oportunidades.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section class="section contact-section" id="contacto">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">05 / CONTACTO</span>
+                    <h2>Conectemos y creemos <span class="gradient-text">algo.</span></h2>
+                    <p>
+                        ¿Tienes una idea, propuesta o proyecto?
+                        Me encantaría conectar contigo.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <article class="contact-card">
+                        <div class="contact-icon">@</div>
+                        <h3>Correo electrónico</h3>
+                        <p>matiasserrato156@gmail.com</p>
+                        <a href="mailto:matiasserrato156@gmail.com">
+                            Enviar correo ↗
+                        </a>
+                    </article>
+
+                    <article class="contact-card">
+                        <div class="contact-icon">☎</div>
+                        <h3>Teléfono</h3>
+                        <p>12345678</p>
+                        <span class="contact-detail">Contacto telefónico</span>
+                    </article>
+
+                    <article class="contact-card">
+                        <div class="contact-icon">⌖</div>
+                        <h3>Ubicación</h3>
+                        <p>Barranquilla, Colombia</p>
+                        <span class="contact-detail">Disponible para conectar</span>
+                    </article>
+
+                    <article class="contact-card">
+                        <div class="contact-icon">GH</div>
+                        <h3>GitHub</h3>
+                        <p>Mis proyectos y repositorios</p>
+                        <a href="https://github.com/matiasserrato156-dotcom"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Visitar GitHub ↗
+                        </a>
+                    </article>
+
+                </div>
+
+                <div class="contact-bottom">
+                    <span class="status-dot"></span>
+                    Abierto a oportunidades de aprendizaje y colaboración
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-bracket">&lt;</span>MS<span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <p>
+                Diseñado y desarrollado por
+                <strong>Matías Serrato</strong>.
+            </p>
+
+            <p class="footer-copy">
+                © <span id="current-year">2026</span> · Todos los derechos reservados.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
